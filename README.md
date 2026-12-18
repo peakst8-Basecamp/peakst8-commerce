@@ -12,7 +12,7 @@ V1 is what we build first. It's the store that V2's coins are spent in.
 ## V1: a better price for members
 
 ```mermaid
-flowchart LR
+flowchart TD
   B[Brand connects once<br/>Shopify or its order system] --> L[Brand picks products<br/>and sets a member price<br/>below its market price]
   L --> S[Products appear in the<br/>peakst8 and FTW stores]
   M[Member signs in] --> S
@@ -34,7 +34,7 @@ flowchart LR
 ## V2: steps become coins, coins become products
 
 ```mermaid
-flowchart LR
+flowchart TD
   W[Member connects<br/>a wearable] --> T[Steps are tracked]
   T --> R[Earning rule<br/>steps → coins]
   R --> Wa[Coins in the<br/>member's wallet]
