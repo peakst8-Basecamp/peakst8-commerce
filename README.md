@@ -1,5 +1,7 @@
 # peakst8 commerce
 
+> **This repo has moved.** The live version is the [peakst8 Commerce product note](https://peakst8-basecamp.github.io/product-notes/commerce/) in [product-notes](https://github.com/peakst8-Basecamp/product-notes/tree/main/commerce). Update it there. This repo is kept for reference.
+
 The member store behind peakst8 and FTW: one backend, run by peakst8 and built with FTW's team.
 
 **First brand: peakst8 × One8.** One8 will give us a line of credit on a set of products. That is the first thing we take live. SuperYou, Ultrahuman, The Whole Truth and other Rainmatter portfolio brands follow; see the [brand pipeline](pipeline.md).
