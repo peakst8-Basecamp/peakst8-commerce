@@ -1,8 +1,13 @@
-# peakst8 × FTW shared commerce
+# peakst8 commerce
+
+The member store behind peakst8 and FTW: one backend, run by peakst8 and built with FTW's team.
+
+**First brand: peakst8 × One8.** One8 will give us a line of credit on a set of products. That is the first thing we take live. SuperYou, Ultrahuman, The Whole Truth and other Rainmatter portfolio brands follow; see the [brand pipeline](pipeline.md).
 
 **We reward good behaviour.** Members who move get better prices from the brands they already buy. Brands get customers who train, without a public discount.
 
 We build it in two versions:
+
 
 - **V1, now: member pricing.** A brand lists on peakst8 and FTW at a price lower than it sells for anywhere else. Members see it and buy it. Simple for the brand, simple for the member, and the same across every brand.
 - **V2, next: move to earn.** A member connects a wearable. Their steps earn a platform currency (coins). They spend coins on brand rewards, and each brand sets how many coins its product costs.
@@ -13,7 +18,7 @@ V1 is what we build first. It's the store that V2's coins are spent in.
 
 ```mermaid
 flowchart TD
-  B[Brand connects once<br/>Shopify or its order system] --> L[Brand picks products<br/>and sets a member price<br/>below its market price]
+  B[Brand connects once<br/>whatever it sells from:<br/>Shopify, WooCommerce, an order system,<br/>its own site, or a simple console] --> L[Brand picks products<br/>and sets a member price<br/>below its market price]
   L --> S[Products appear in the<br/>peakst8 and FTW stores]
   M[Member signs in] --> S
   S --> C[Member buys at the<br/>member price, prepaid]
@@ -24,7 +29,7 @@ flowchart TD
 
 | Step | Who | What happens |
 | --- | --- | --- |
-| 1. Connect | Brand | Installs our Shopify app or shares access to its order system. About an hour of the brand's time. |
+| 1. Connect | Brand | Connects whatever it already sells from: a Shopify or WooCommerce app, its order system, our Brand API for a custom site, or the brand console if it has no tech team. About an hour of the brand's time on a supported system. |
 | 2. List | Brand, with us | Picks which products to list and sets the member price, lower than its market price. |
 | 3. Browse | Member | Signs in to peakst8 or FTW and sees the member price. Non-members never see it. |
 | 4. Buy | Member | Pays upfront through Razorpay. We check stock live before taking payment. |
@@ -68,10 +73,15 @@ What V2 adds to V1:
 
 Health data stays in the activity system. Brands only see that a member redeemed coins, never their steps.
 
-## The full specs
+## What's in this repo
 
-- [Shared commerce tech spec](docs/shared-commerce-tech-spec.md): what we're building, the single API, money, and the build plan.
-- [Brand integration tech spec](docs/brand-integration-spec.md): how a brand like SuperYou plugs in as one more sales channel, covering products and images, stock, orders, support, returns and onboarding.
+| Read | For | What it covers |
+| --- | --- | --- |
+| [Brand pipeline](pipeline.md) | Everyone | Every brand we can talk to, its stage, owner and next step |
+| [Platform design](docs/platform-design.md) | Harsha and the build team | How to build for any brand system and the whole brand lifecycle; V2 coin ledger; build sequence |
+| [What the specs don't cover yet](docs/gaps.md) | Arvind, Harsha, Sameer | 18 flagged gaps, five of which block the pilot |
+| [Shared commerce tech spec](docs/shared-commerce-tech-spec.md) | Build team | The single API, money flow, build plan |
+| [Brand integration tech spec](docs/brand-integration-spec.md) | Build team | How one brand plugs in: products, stock, orders, support, returns, onboarding |
 
 ## Status
 
